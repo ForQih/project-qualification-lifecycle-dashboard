@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Project &amp; Qualification Lifecycle Dashboard v3.3.0</title>
+  <title>Project &amp; Qualification Lifecycle Dashboard v3.3.2</title>
   <!-- Offline utility stylesheet: Tailwind CSS 4.1.10, generated from this document. -->
   <style id="compiled-utilities">
 /*
@@ -2085,6 +2085,417 @@ SOFTWARE.
     #about-dialog{width:min(860px,calc(100% - 24px));max-height:90vh;margin:auto;padding:0;border:1px solid var(--border-default);border-radius:16px;background:var(--bg-surface);color:var(--text-primary);box-shadow:0 22px 60px #0005;overflow:auto}#about-dialog::backdrop{background:#02061799;backdrop-filter:blur(2px)}.about-head{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 20px;background:var(--bg-surface);border-bottom:1px solid var(--border-default)}.about-head h2{font-size:20px;font-weight:750;margin:0}.about-head p{font-size:12px;color:var(--text-muted);margin:4px 0 0}.about-body{padding:18px 20px;display:grid;gap:18px;font-size:13px;line-height:1.6;color:var(--text-secondary)}.about-body h3{font-size:15px;color:var(--text-primary);font-weight:700;margin:0 0 7px}.about-body p{margin:0 0 6px}.about-body ol{list-style:decimal;padding-left:20px}.about-body li{margin:4px 0}.about-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.about-feature{border:1px solid var(--border-default);border-radius:9px;padding:10px;background:var(--bg-surface-subtle)}.about-feature strong{display:block;color:var(--text-primary);font-size:13px;margin-bottom:3px}.about-note{border-left:3px solid #d97706;padding:10px 12px;background:var(--bg-surface-muted);border-radius:5px}.about-body details{border:1px solid var(--border-default);border-radius:8px;padding:9px 11px}.about-body summary{cursor:pointer;font-weight:700;color:var(--text-primary)}.about-docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin-top:10px}.about-docs div{border-bottom:1px solid var(--border-subtle);padding:5px 0;font-size:12px}.about-docs b{color:var(--text-primary)}.about-footer{padding:12px 20px;border-top:1px solid var(--border-default);display:flex;justify-content:flex-end;background:var(--bg-surface)}.about-footer button{background:#2563eb;color:white;border:0;border-radius:8px;padding:8px 14px;font-weight:650;font-size:13px}.about-close{background:var(--bg-surface-muted);border:1px solid var(--border-default);border-radius:7px;padding:4px 10px;font-size:20px;line-height:1.3;color:var(--text-primary)}[data-theme=dark] .gantt-phase .phase-index{color:#93c5fd}
     .desc-toggle{display:inline-flex;align-items:center;gap:4px;padding:3px;background:var(--bg-surface-muted);border:1px solid var(--border-default);border-radius:12px}.desc-toggle span{font-size:11px;font-weight:700;color:var(--text-muted);padding:0 6px}.desc-toggle button{border:0;background:transparent;padding:6px 9px;border-radius:8px;font-size:11px;font-weight:700;color:var(--text-secondary);cursor:pointer}.desc-toggle button[aria-pressed=true]{background:#2563eb;color:#fff}.guide-callout{padding:13px 14px;border-radius:12px;border:1px solid var(--border-default);background:var(--bg-surface-subtle)}.guide-callout h4{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin:0;display:flex;align-items:center;gap:6px}.guide-callout p{font-size:12px;line-height:1.6;margin:6px 0 0}.guide-callout .dot{width:8px;height:8px;border-radius:999px;display:inline-block;background:currentColor;flex:none}.guide-callout.card-plain{background:#eef4ff;border-color:#bfdbfe}.guide-callout.card-plain h4{color:#1d4ed8}.guide-callout.card-plain p{color:#1e3a8a}.guide-callout.card-soft{background:#eff6ff;border-color:#93c5fd}.guide-callout.card-soft h4{color:#1d4ed8}.guide-callout.card-soft p{color:#1e3a8a}.guide-callout.card-hard{background:#fff7ed;border-color:#fdba74}.guide-callout.card-hard h4{color:#9a3412}.guide-callout.card-hard p{color:#7c2d12}.guide-callout.card-exit{background:#ecfdf5;border-color:#6ee7b7}.guide-callout.card-exit h4{color:#047857}.guide-callout.card-exit p{color:#065f46}.guide-callout.card-watchout{background:#f8fafc;border-color:#cbd5e1}.guide-callout.card-watchout h4{color:#475569}.guide-callout.card-watchout p{color:#334155}.guide-callout.card-version{background:#f5f3ff;border-color:#c4b5fd}.guide-callout.card-version h4{color:#6d28d9}.guide-callout.card-version p{color:#5b21b6}.guide-callout.card-scope{background:var(--bg-surface-subtle);border-color:var(--border-default)}.guide-callout.card-scope h4{color:var(--text-primary)}.guide-callout.card-scope p{color:var(--text-secondary)}.guide-callout.card-note h4{color:var(--text-primary)}.guide-callout.card-note p{color:var(--text-secondary)}[data-theme=dark] .guide-callout.card-plain{background:rgba(37,99,235,.16);border-color:#3b82f6}[data-theme=dark] .guide-callout.card-plain h4{color:#bfdbfe}[data-theme=dark] .guide-callout.card-plain p{color:#dbeafe}[data-theme=dark] .guide-callout.card-soft{background:rgba(37,99,235,.14);border-color:#60a5fa}[data-theme=dark] .guide-callout.card-soft h4{color:#bfdbfe}[data-theme=dark] .guide-callout.card-soft p{color:#dbeafe}[data-theme=dark] .guide-callout.card-hard{background:rgba(217,119,6,.14);border-color:#f59e0b}[data-theme=dark] .guide-callout.card-hard h4{color:#fde68a}[data-theme=dark] .guide-callout.card-hard p{color:#fef3c7}[data-theme=dark] .guide-callout.card-exit{background:rgba(5,150,105,.16);border-color:#34d399}[data-theme=dark] .guide-callout.card-exit h4{color:#a7f3d0}[data-theme=dark] .guide-callout.card-exit p{color:#d1fae5}[data-theme=dark] .guide-callout.card-watchout{background:rgba(51,65,85,.55);border-color:#64748b}[data-theme=dark] .guide-callout.card-watchout h4{color:#e2e8f0}[data-theme=dark] .guide-callout.card-watchout p{color:#cbd5e1}[data-theme=dark] .guide-callout.card-version{background:rgba(109,40,217,.18);border-color:#8b5cf6}[data-theme=dark] .guide-callout.card-version h4{color:#ddd6fe}[data-theme=dark] .guide-callout.card-version p{color:#ede9fe}[data-theme=dark] .about-note{background:var(--bg-surface-muted);color:var(--text-secondary)}
     @media(max-width:650px){.gantt-shell{padding:8px}.gantt-grid{--lane-width:112px;--slot-width:190px}.gantt-grid.compact-board{--slot-width:158px}.gantt-lane{padding:8px 5px}.gantt-lane strong{font-size:11px;padding-left:5px}.gantt-lane small{font-size:9px;padding-left:8px}.gantt-scroll{--lane-width:112px;max-height:65vh}.about-feature-grid,.about-docs{grid-template-columns:1fr}.about-body,.about-head{padding:14px}.gantt-corner,.gantt-phase{padding:8px}.gantt-phase strong{font-size:12px}}
+
+  /* v3.3.2 — complete semantic theme coverage, including legacy utility variants.
+     Keep backgrounds and foregrounds in paired palettes; opaque colors make
+     the contrast stable in nested panels and modal overlays. */
+  :root { color-scheme:light; --text-faint:#526174; --readable-border:#cbd5e1; }
+  [data-theme="dark"] { color-scheme:dark; --bg-page:#0b1120; --bg-surface:#111827; --bg-surface-subtle:#151f30; --bg-surface-muted:#1e293b; --bg-input:#1e293b; --border-default:#344155; --border-subtle:#293548; --text-primary:#f8fafc; --text-secondary:#e2e8f0; --text-muted:#b8c5d6; --text-faint:#a7b6ca; --readable-border:#52647d; --card-parallel-bg:#182337; --card-selected-bg:#162b4e; --card-pred-bg:#302619; --card-succ-bg:#122e2a; --card-highlight-bg:#252546; }
+  /* Subdued cards remain readable; highlighting is conveyed by borders too. */
+  .task-card.is-dimmed { opacity:1; filter:none; }
+  .task-card.is-dimmed:not(.is-selected) { background:var(--bg-surface-subtle); border-color:var(--border-default); border-left-color:var(--text-faint); }
+  .task-card.is-dimmed .plan-title,.task-card.is-dimmed .plan-subtitle { color:var(--text-muted); }
+  .task-card.is-dimmed .mini-progress { opacity:.7; }
+  .task-card.is-dimmed .actor-mini.lead { color:var(--text-secondary); background:var(--bg-surface-muted); border-color:var(--border-default); }
+  .plan-state.na,.gate-chip.na { color:var(--text-muted); }
+  /* Accessible reading sizes for guidance, not only heading badges. */
+  #drawer-body { font-size:14px; line-height:1.65; }
+  #drawer-body :is(.text-xs,.text-\[11px\]) { font-size:13px; line-height:1.6; }
+  #drawer-body :is(.guide-callout p,.gate-panel p,.gate-intro p,.gate-row>div,.gate-free,.gate-confirm,.gate-action,.reference-links) { font-size:13px; line-height:1.65; }
+  #drawer-body .guide-callout h4 { font-size:12px; line-height:1.4; }
+  #drawer-body .gate-chip { font-size:12px; padding:6px 9px; }
+  #drawer-body .gate-row>b { font-size:11px; }
+  #drawer-body .guide-callout { padding:14px; }
+  #drawer-body .guide-callout.card-note { background:var(--bg-surface-subtle); }
+  #drawer-body input[type=checkbox],#optional-plan { accent-color:#2563eb; }
+  #backup-modal,#gamp-modal { z-index:60; }
+  #backup-modal>div:nth-child(2),#gamp-modal>div:nth-child(2) { display:flex; flex-direction:column; max-height:calc(100dvh - 32px); }
+  #backup-modal>div:nth-child(2)>div:nth-child(2),#gamp-modal>div:nth-child(2)>div:nth-child(2) { flex:1 1 auto; min-height:0; max-height:none; overscroll-behavior:contain; }
+  #backup-modal>div:nth-child(2)>:first-child,#backup-modal>div:nth-child(2)>:last-child,#gamp-modal>div:nth-child(2)>:first-child,#gamp-modal>div:nth-child(2)>:last-child { flex-shrink:0; }
+  :is(#backup-modal,#gamp-modal) :is(.text-xs,.text-\[11px\]) { font-size:13px; line-height:1.65; }
+  :is(#backup-modal,#gamp-modal) .text-\[10px\] { font-size:11px; line-height:1.5; }
+  :is(#backup-modal,#gamp-modal) .grid>div>.flex { flex-wrap:wrap; }
+  :is(#backup-modal,#gamp-modal) code { overflow-wrap:anywhere; }
+  #backup-modal-title,#gamp-modal-title { font-size:17px; line-height:1.4; }
+  .about-body { font-size:14px; line-height:1.65; }
+  .about-docs div { font-size:13px; }
+  #topic-trace-strip .trace-step .text-\[11px\] { font-size:12px; line-height:1.6; }
+  #topic-trace-strip .trace-step { min-width:245px; max-width:300px; }
+  [data-theme=dark] .guide-callout.card-plain,[data-theme=dark] .guide-callout.card-soft { background:#142947; }
+  [data-theme=dark] .guide-callout.card-hard { background:#342718; }
+  [data-theme=dark] .guide-callout.card-exit { background:#12332b; }
+  [data-theme=dark] .guide-callout.card-watchout { background:#202c3e; }
+  [data-theme=dark] .guide-callout.card-version { background:#2b2143; }
+  [data-theme=dark] .study-card { background-color:#142338!important; border-color:#3c5b83!important; }
+  [data-theme=dark] .example-box { background-color:#172438!important; border-color:#344155!important; }
+  [data-theme=dark] .layout-toggle button:not([aria-pressed=true]) { color:var(--text-secondary); }
+  [data-theme=dark] input[type=text]::placeholder { color:var(--text-faint); opacity:1; }
+  [data-theme=dark] ::selection { background:#31558a!important; color:#fff!important; }
+  /* Solid action colors must keep white labels readable in both themes. */
+  .bg-amber-600.text-white { background-color:#92400e!important; }
+  .bg-emerald-600.text-white { background-color:#047857!important; }
+  .bg-emerald-600.text-white:hover { background-color:#065f46!important; }
+  .bg-amber-600.text-white:hover { background-color:#78350f!important; }
+  [data-theme=dark] .bg-slate-900.text-white { background:#263449!important; }
+  [data-theme=dark] .bg-slate-800.text-white { background:#344155!important; }
+  [data-theme=dark] .gantt-phase .phase-index { color:#bfdbfe; }
+  [data-theme=dark] .plan-state.progress { color:#a5ccff; }
+  [data-theme=dark] .plan-state.blocked { color:#fcd34d; }
+  [data-theme=dark] .plan-state.ready,[data-theme=dark] .plan-state.done { color:#86efac; }
+  [data-theme=dark] .gate-chip:focus-visible,[data-theme=dark] button:focus-visible { outline-color:#93c5fd; }
+  @media(max-width:650px) { #drawer-body { padding:16px; } #inspector-drawer>div:first-child { padding:14px; } :is(#backup-modal,#gamp-modal)>div:nth-child(2)>div { padding:14px; } #backup-modal,#gamp-modal { padding:8px; } #backup-modal>div:nth-child(2),#gamp-modal>div:nth-child(2) { max-height:calc(100dvh - 16px); } }
+[data-theme=dark] [class~="bg-blue-50"],
+[data-theme=dark] [class~="bg-blue-50/25"],
+[data-theme=dark] [class~="bg-blue-50/40"],
+[data-theme=dark] [class~="bg-blue-50/50"],
+[data-theme=dark] [class~="bg-blue-50/60"],
+[data-theme=dark] [class~="bg-blue-50/70"],
+[data-theme=dark] [class~="bg-blue-50/80"],
+[data-theme=dark] [class~="bg-blue-50/90"] {background-color:#142947!important;}
+[data-theme=dark] [class~="hover:bg-blue-50"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-50/40"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-50/50"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-50/60"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-50/70"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-50/80"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-50/90"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="bg-blue-100"],
+[data-theme=dark] [class~="bg-blue-100/25"],
+[data-theme=dark] [class~="bg-blue-100/40"],
+[data-theme=dark] [class~="bg-blue-100/50"],
+[data-theme=dark] [class~="bg-blue-100/60"],
+[data-theme=dark] [class~="bg-blue-100/70"],
+[data-theme=dark] [class~="bg-blue-100/80"],
+[data-theme=dark] [class~="bg-blue-100/90"] {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100/40"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100/50"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100/60"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100/70"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100/80"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="hover:bg-blue-100/90"]:hover {background-color:#1d3659!important;}
+[data-theme=dark] [class~="text-blue-600"], [data-theme=dark] [class~="hover:text-blue-600"]:hover {color:#bfdbfe!important;}
+[data-theme=dark] [class~="text-blue-700"], [data-theme=dark] [class~="hover:text-blue-700"]:hover {color:#bfdbfe!important;}
+[data-theme=dark] [class~="text-blue-800"], [data-theme=dark] [class~="hover:text-blue-800"]:hover {color:#bfdbfe!important;}
+[data-theme=dark] [class~="text-blue-900"], [data-theme=dark] [class~="hover:text-blue-900"]:hover {color:#bfdbfe!important;}
+[data-theme=dark] [class~="border-blue-200"] {border-color:#3c5b83!important;}
+[data-theme=dark] [class~="border-blue-200/70"] {border-color:#3c5b83!important;}
+[data-theme=dark] [class~="bg-amber-50"],
+[data-theme=dark] [class~="bg-amber-50/25"],
+[data-theme=dark] [class~="bg-amber-50/40"],
+[data-theme=dark] [class~="bg-amber-50/50"],
+[data-theme=dark] [class~="bg-amber-50/60"],
+[data-theme=dark] [class~="bg-amber-50/70"],
+[data-theme=dark] [class~="bg-amber-50/80"],
+[data-theme=dark] [class~="bg-amber-50/90"] {background-color:#342718!important;}
+[data-theme=dark] [class~="hover:bg-amber-50"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-50/40"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-50/50"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-50/60"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-50/70"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-50/80"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-50/90"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="bg-amber-100"],
+[data-theme=dark] [class~="bg-amber-100/25"],
+[data-theme=dark] [class~="bg-amber-100/40"],
+[data-theme=dark] [class~="bg-amber-100/50"],
+[data-theme=dark] [class~="bg-amber-100/60"],
+[data-theme=dark] [class~="bg-amber-100/70"],
+[data-theme=dark] [class~="bg-amber-100/80"],
+[data-theme=dark] [class~="bg-amber-100/90"] {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100/40"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100/50"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100/60"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100/70"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100/80"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="hover:bg-amber-100/90"]:hover {background-color:#49351c!important;}
+[data-theme=dark] [class~="text-amber-600"], [data-theme=dark] [class~="hover:text-amber-600"]:hover {color:#fde68a!important;}
+[data-theme=dark] [class~="text-amber-700"], [data-theme=dark] [class~="hover:text-amber-700"]:hover {color:#fde68a!important;}
+[data-theme=dark] [class~="text-amber-800"], [data-theme=dark] [class~="hover:text-amber-800"]:hover {color:#fde68a!important;}
+[data-theme=dark] [class~="text-amber-900"], [data-theme=dark] [class~="hover:text-amber-900"]:hover {color:#fde68a!important;}
+[data-theme=dark] [class~="border-amber-200"] {border-color:#87602b!important;}
+[data-theme=dark] [class~="border-amber-200/70"] {border-color:#87602b!important;}
+[data-theme=dark] [class~="bg-emerald-50"],
+[data-theme=dark] [class~="bg-emerald-50/25"],
+[data-theme=dark] [class~="bg-emerald-50/40"],
+[data-theme=dark] [class~="bg-emerald-50/50"],
+[data-theme=dark] [class~="bg-emerald-50/60"],
+[data-theme=dark] [class~="bg-emerald-50/70"],
+[data-theme=dark] [class~="bg-emerald-50/80"],
+[data-theme=dark] [class~="bg-emerald-50/90"] {background-color:#12332b!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50/40"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50/50"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50/60"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50/70"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50/80"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-50/90"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="bg-emerald-100"],
+[data-theme=dark] [class~="bg-emerald-100/25"],
+[data-theme=dark] [class~="bg-emerald-100/40"],
+[data-theme=dark] [class~="bg-emerald-100/50"],
+[data-theme=dark] [class~="bg-emerald-100/60"],
+[data-theme=dark] [class~="bg-emerald-100/70"],
+[data-theme=dark] [class~="bg-emerald-100/80"],
+[data-theme=dark] [class~="bg-emerald-100/90"] {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100/40"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100/50"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100/60"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100/70"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100/80"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="hover:bg-emerald-100/90"]:hover {background-color:#1c4438!important;}
+[data-theme=dark] [class~="text-emerald-600"], [data-theme=dark] [class~="hover:text-emerald-600"]:hover {color:#a7f3d0!important;}
+[data-theme=dark] [class~="text-emerald-700"], [data-theme=dark] [class~="hover:text-emerald-700"]:hover {color:#a7f3d0!important;}
+[data-theme=dark] [class~="text-emerald-800"], [data-theme=dark] [class~="hover:text-emerald-800"]:hover {color:#a7f3d0!important;}
+[data-theme=dark] [class~="text-emerald-900"], [data-theme=dark] [class~="hover:text-emerald-900"]:hover {color:#a7f3d0!important;}
+[data-theme=dark] [class~="border-emerald-200"] {border-color:#366f5d!important;}
+[data-theme=dark] [class~="border-emerald-200/70"] {border-color:#366f5d!important;}
+[data-theme=dark] [class~="bg-indigo-50"],
+[data-theme=dark] [class~="bg-indigo-50/25"],
+[data-theme=dark] [class~="bg-indigo-50/40"],
+[data-theme=dark] [class~="bg-indigo-50/50"],
+[data-theme=dark] [class~="bg-indigo-50/60"],
+[data-theme=dark] [class~="bg-indigo-50/70"],
+[data-theme=dark] [class~="bg-indigo-50/80"],
+[data-theme=dark] [class~="bg-indigo-50/90"] {background-color:#242b4a!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50/40"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50/50"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50/60"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50/70"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50/80"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-50/90"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="bg-indigo-100"],
+[data-theme=dark] [class~="bg-indigo-100/25"],
+[data-theme=dark] [class~="bg-indigo-100/40"],
+[data-theme=dark] [class~="bg-indigo-100/50"],
+[data-theme=dark] [class~="bg-indigo-100/60"],
+[data-theme=dark] [class~="bg-indigo-100/70"],
+[data-theme=dark] [class~="bg-indigo-100/80"],
+[data-theme=dark] [class~="bg-indigo-100/90"] {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100/40"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100/50"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100/60"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100/70"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100/80"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="hover:bg-indigo-100/90"]:hover {background-color:#30385d!important;}
+[data-theme=dark] [class~="text-indigo-600"], [data-theme=dark] [class~="hover:text-indigo-600"]:hover {color:#c7d2fe!important;}
+[data-theme=dark] [class~="text-indigo-700"], [data-theme=dark] [class~="hover:text-indigo-700"]:hover {color:#c7d2fe!important;}
+[data-theme=dark] [class~="text-indigo-800"], [data-theme=dark] [class~="hover:text-indigo-800"]:hover {color:#c7d2fe!important;}
+[data-theme=dark] [class~="text-indigo-900"], [data-theme=dark] [class~="hover:text-indigo-900"]:hover {color:#c7d2fe!important;}
+[data-theme=dark] [class~="border-indigo-200"] {border-color:#566399!important;}
+[data-theme=dark] [class~="border-indigo-200/70"] {border-color:#566399!important;}
+[data-theme=dark] [class~="bg-violet-50"],
+[data-theme=dark] [class~="bg-violet-50/25"],
+[data-theme=dark] [class~="bg-violet-50/40"],
+[data-theme=dark] [class~="bg-violet-50/50"],
+[data-theme=dark] [class~="bg-violet-50/60"],
+[data-theme=dark] [class~="bg-violet-50/70"],
+[data-theme=dark] [class~="bg-violet-50/80"],
+[data-theme=dark] [class~="bg-violet-50/90"] {background-color:#2b2143!important;}
+[data-theme=dark] [class~="hover:bg-violet-50"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-50/40"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-50/50"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-50/60"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-50/70"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-50/80"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-50/90"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="bg-violet-100"],
+[data-theme=dark] [class~="bg-violet-100/25"],
+[data-theme=dark] [class~="bg-violet-100/40"],
+[data-theme=dark] [class~="bg-violet-100/50"],
+[data-theme=dark] [class~="bg-violet-100/60"],
+[data-theme=dark] [class~="bg-violet-100/70"],
+[data-theme=dark] [class~="bg-violet-100/80"],
+[data-theme=dark] [class~="bg-violet-100/90"] {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100/40"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100/50"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100/60"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100/70"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100/80"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="hover:bg-violet-100/90"]:hover {background-color:#3a2d55!important;}
+[data-theme=dark] [class~="text-violet-600"], [data-theme=dark] [class~="hover:text-violet-600"]:hover {color:#ddd6fe!important;}
+[data-theme=dark] [class~="text-violet-700"], [data-theme=dark] [class~="hover:text-violet-700"]:hover {color:#ddd6fe!important;}
+[data-theme=dark] [class~="text-violet-800"], [data-theme=dark] [class~="hover:text-violet-800"]:hover {color:#ddd6fe!important;}
+[data-theme=dark] [class~="text-violet-900"], [data-theme=dark] [class~="hover:text-violet-900"]:hover {color:#ddd6fe!important;}
+[data-theme=dark] [class~="border-violet-200"] {border-color:#70569a!important;}
+[data-theme=dark] [class~="border-violet-200/70"] {border-color:#70569a!important;}
+[data-theme=dark] [class~="bg-slate-50"],
+[data-theme=dark] [class~="bg-slate-50/25"],
+[data-theme=dark] [class~="bg-slate-50/40"],
+[data-theme=dark] [class~="bg-slate-50/50"],
+[data-theme=dark] [class~="bg-slate-50/60"],
+[data-theme=dark] [class~="bg-slate-50/70"],
+[data-theme=dark] [class~="bg-slate-50/80"],
+[data-theme=dark] [class~="bg-slate-50/90"] {background-color:#151f30!important;}
+[data-theme=dark] [class~="hover:bg-slate-50"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-50/40"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-50/50"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-50/60"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-50/70"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-50/80"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-50/90"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="bg-slate-100"],
+[data-theme=dark] [class~="bg-slate-100/25"],
+[data-theme=dark] [class~="bg-slate-100/40"],
+[data-theme=dark] [class~="bg-slate-100/50"],
+[data-theme=dark] [class~="bg-slate-100/60"],
+[data-theme=dark] [class~="bg-slate-100/70"],
+[data-theme=dark] [class~="bg-slate-100/80"],
+[data-theme=dark] [class~="bg-slate-100/90"] {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100/40"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100/50"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100/60"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100/70"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100/80"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-100/90"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="bg-slate-200"],
+[data-theme=dark] [class~="bg-slate-200/25"],
+[data-theme=dark] [class~="bg-slate-200/40"],
+[data-theme=dark] [class~="bg-slate-200/50"],
+[data-theme=dark] [class~="bg-slate-200/60"],
+[data-theme=dark] [class~="bg-slate-200/70"],
+[data-theme=dark] [class~="bg-slate-200/80"],
+[data-theme=dark] [class~="bg-slate-200/90"] {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200/40"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200/50"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200/60"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200/70"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200/80"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-200/90"]:hover {background-color:#243248!important;}
+[data-theme=dark] [class~="hover:bg-slate-300/80"]:hover { background-color:#344155!important; }
+[data-theme=dark] [class~="hover:text-slate-600"]:hover,[data-theme=dark] [class~="hover:text-slate-700"]:hover,[data-theme=dark] [class~="hover:text-slate-900"]:hover {color:#f8fafc!important;}
+[data-theme=dark] .task-card.is-selected {background-color:var(--card-selected-bg)!important;}
+[data-theme=dark] .task-card.is-predecessor {background-color:var(--card-pred-bg)!important;}
+[data-theme=dark] .task-card.is-successor {background-color:var(--card-succ-bg)!important;}
+[data-theme=dark] .task-card.is-highlight {background-color:var(--card-highlight-bg)!important;}
+
+
+  [data-theme=light] { --text-muted:#526174; }
+  [data-theme=light] .text-slate-400,[data-theme=light] .text-slate-500 { color:#526174!important; }
+  [data-theme=light] .text-emerald-600 { color:#047857!important; }
+  [data-theme=light] .text-amber-600 { color:#92400e!important; }
+  [data-theme=light] .text-blue-600 { color:#1d4ed8!important; }
+  [data-theme=light] .hover\:text-blue-600:hover { color:#1d4ed8!important; }
+  /* Avoid interpolating unrelated foreground/background palettes on theme switch. */
+  html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after { transition:none!important; }
+
+/* v3.3.2 — typography for extended reading; native fonts, no network dependency. */
+:root {
+  --reading-font: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --read-body: 15px;
+  --read-small: 13px;
+  --read-label: 12px;
+  --read-heading: 17px;
+  --read-title: 21px;
+  --read-line: 1.65;
+}
+:root[data-reading-size="large"] {
+  --read-body: 17px;
+  --read-small: 15px;
+  --read-label: 14px;
+  --read-heading: 19px;
+  --read-title: 23px;
+  --read-line: 1.7;
+}
+html,body {font-family:var(--reading-font);font-weight:400;font-kerning:normal;}
+body {font-size:14px;line-height:1.5;letter-spacing:normal;}
+button,input,select,textarea {font-family:inherit;}
+/* Keep navigation compact; increase the information rather than every pixel. */
+header h1 {font-size:21px;line-height:1.3;letter-spacing:-.02em;font-weight:700;}
+header :is(button,select,input) {font-size:13px;line-height:1.45;}
+header .desc-toggle span {font-size:12px;}
+.actor-card p {font-size:13px;line-height:1.55;}
+.actor-card .text-xs {font-size:13px;line-height:1.4;}
+.plan-top strong {font-size:19px;line-height:1.35;}
+.plan-top small,.plan-disclaimer,.gantt-help {font-size:12px;line-height:1.55;}
+.plan-controls :is(button,select,label),.phase-nav button {font-size:13px;line-height:1.45;}
+.plan-card {gap:8px;line-height:1.45;}
+.plan-card .plan-title,.gantt-grid .plan-title {font-size:17px;line-height:1.3;font-weight:700;letter-spacing:-.015em;}
+.plan-card .plan-subtitle,.gantt-grid .plan-subtitle {font-size:13px;line-height:1.5;font-weight:400;}
+.plan-card :is(.plan-meta,.scope-mini,.actor-mini,.plan-workstream,.plan-progress) {font-size:11px;line-height:1.4;}
+.plan-card .plan-state {font-size:12px;line-height:1.4;}
+.gantt-phase strong,.gantt-lane strong {font-size:14px;line-height:1.35;}
+.gantt-phase small,.gantt-lane small,.gantt-corner small {font-size:12px;line-height:1.45;}
+.gantt-grid {--slot-width:244px;--lane-width:190px;}
+.gantt-scroll {--lane-width:190px;}
+.gantt-grid.compact-board {--slot-width:190px;}
+.gantt-grid .plan-card {min-height:170px;}
+.gantt-grid.compact-board .plan-card {min-height:130px;}
+.phase-heading h2 {font-size:17px;line-height:1.4;}
+.phase-heading p,.operation-card {font-size:14px;line-height:1.6;}
+.phase-track h3 {font-size:12px;line-height:1.4;}
+/* Primary reading surfaces: size, line spacing, weight, and line length. */
+#inspector-drawer {max-width:min(100%,680px);}
+[data-reading-size="large"] #inspector-drawer {max-width:min(100%,740px);}
+#inspector-drawer>div:first-child {max-height:44dvh;overflow-y:auto;}
+#drawer-title {font-size:var(--read-title);line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+#inspector-drawer :is(#drawer-phase-badge,#drawer-mode-badge,#drawer-actors-row span) {font-size:var(--read-label);line-height:1.4;}
+#oq-pq-tabs {flex-wrap:wrap;}
+#oq-pq-tabs button,.inspector-nav button {font-size:var(--read-small);line-height:1.4;padding:8px 10px;white-space:normal;}
+#drawer-body {font-size:var(--read-body);line-height:var(--read-line);min-height:0;overflow-wrap:anywhere;}
+#drawer-body :is(.text-xs,.text-\[11px\],.guide-callout p,.gate-panel p,.gate-intro p,.gate-row>div,.gate-free,.gate-confirm,.gate-action,.reference-links,.example-box) {font-size:var(--read-body);line-height:var(--read-line);}
+#drawer-body :is(.text-\[10px\],.gate-row>b,.guide-callout h4) {font-size:var(--read-label);line-height:1.5;letter-spacing:.025em;}
+#drawer-body :is(button,.gate-chip,.plan-state) {font-size:var(--read-small);line-height:1.45;white-space:normal;}
+#drawer-body :is(.gate-title strong,.gate-intro>strong) {font-size:var(--read-heading);line-height:1.4;}
+#drawer-body :is(.guide-callout p,.gate-intro p,.gate-panel p) {font-weight:400;}
+#drawer-body .guide-callout p {margin-top:8px;}
+#drawer-body :is(.gate-panel,.gate-intro,.guide-callout) {padding:16px;}
+#drawer-body .guide-callout.card-hard,#drawer-body .guide-callout.card-exit {min-width:0;}
+#drawer-body .guide-callout.card-hard h4,#drawer-body .guide-callout.card-exit h4 {align-items:flex-start;}
+#drawer-body input[type=checkbox] {width:18px;height:18px;flex-shrink:0;}
+#drawer-body .example-box {padding:12px 15px;}
+#drawer-body .study-card {line-height:var(--read-line);}
+#drawer-body :is(p,li,.example-box) {max-width:75ch;}
+:is(#backup-modal,#gamp-modal)>div:nth-child(2) {max-width:780px;}
+[data-reading-size="large"] :is(#backup-modal,#gamp-modal)>div:nth-child(2) {max-width:860px;}
+:is(#backup-modal,#gamp-modal)>div:nth-child(2)>div:nth-child(2) {font-size:var(--read-body);line-height:var(--read-line);overflow-wrap:anywhere;}
+:is(#backup-modal,#gamp-modal) :is(.text-xs,.text-\[11px\]) {font-size:var(--read-body);line-height:var(--read-line);}
+:is(#backup-modal,#gamp-modal) :is(.text-\[10px\],.grid span.rounded) {font-size:var(--read-label);line-height:1.5;letter-spacing:.025em;}
+:is(#backup-modal,#gamp-modal) button {font-size:var(--read-small);line-height:1.45;}
+#backup-modal-title,#gamp-modal-title {font-size:var(--read-title);line-height:1.35;}
+:is(#backup-modal,#gamp-modal) :is(p,li) {max-width:78ch;}
+:is(#backup-modal,#gamp-modal) li+li {margin-top:6px;}
+#about-dialog {width:min(960px,calc(100% - 24px));}
+.about-head h2 {font-size:var(--read-title);line-height:1.35;}
+.about-head p,.about-footer button {font-size:var(--read-small);line-height:1.5;}
+.about-body {font-size:var(--read-body);line-height:var(--read-line);gap:22px;overflow-wrap:anywhere;}
+.about-body h3,.about-feature strong {font-size:var(--read-heading);line-height:1.4;}
+.about-body p {max-width:78ch;margin-bottom:9px;}
+.about-body li {margin:7px 0;}
+.about-docs div {font-size:var(--read-body);line-height:var(--read-line);padding:9px 0;}
+.about-feature {padding:14px;}
+#topic-trace-strip .trace-step {min-width:270px;max-width:330px;}
+#topic-trace-strip .trace-step .text-\[11px\] {font-size:var(--read-body);line-height:var(--read-line);}
+#topic-trace-strip :is(.text-xs,.text-\[10px\]) {font-size:var(--read-small);line-height:1.5;}
+#topic-trace-strip .text-sm {font-size:var(--read-heading);}
+#topic-trace-strip .trace-step {overflow-wrap:anywhere;}
+.reading-control {display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;padding:3px;border:1px solid var(--border-default);border-radius:9px;background:var(--bg-surface-muted);color:var(--text-secondary);}
+.reading-control .reading-label {font-size:12px;font-weight:600;padding:0 5px;}
+.reading-control button {font-size:13px!important;line-height:1.4!important;padding:6px 9px!important;border:0!important;border-radius:6px;background:transparent;color:var(--text-secondary);font-weight:600;cursor:pointer;white-space:nowrap;}
+.reading-control button[aria-pressed=true] {background:#2563eb;color:white;}
+.reading-control button:hover:not([aria-pressed=true]) {background:var(--bg-surface);color:var(--text-primary);}
+.reading-inline {margin-top:10px;}
+@media(max-width:650px) {
+ header h1 {font-size:18px;} header {position:relative!important;}
+ .gantt-grid {--slot-width:215px;--lane-width:112px;}
+ .gantt-scroll {--lane-width:112px;}
+ .gantt-grid.compact-board {--slot-width:176px;}
+ .gantt-lane strong {font-size:12px;} .gantt-lane small {font-size:11px;}
+ .gantt-phase strong {font-size:13px;}
+ #drawer-body :is(.gate-panel,.gate-intro,.guide-callout) {padding:12px;}
+ #drawer-body :is(.grid,.guide-callout) {min-width:0;}
+ .about-head {flex-wrap:wrap;}
+ .about-body {gap:18px;}
+}
+@media(max-height:600px) {header {position:relative!important;}}
+
 </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-blue-100 selection:text-blue-900">
@@ -2102,7 +2513,7 @@ SOFTWARE.
           </div>
           <div>
             <h1 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Project &amp; Qualification Lifecycle Dashboard</h1>
-            <p class="text-xs sm:text-sm text-slate-500">Interactive SDLC &amp; GxP Compliance Guide · v3.3.0</p>
+            <p class="text-xs sm:text-sm text-slate-500">Interactive SDLC &amp; GxP Compliance Guide · v3.3.2</p>
           </div>
         </div>
 
@@ -2186,6 +2597,7 @@ SOFTWARE.
             <span id="theme-toggle-label">Day</span>
           </button>
 
+          <div class="reading-control" role="group" aria-label="Reading text size"><span class="reading-label">Text size</span><button type="button" data-reading-size-choice="normal" aria-pressed="true">A Standard</button><button type="button" data-reading-size-choice="large" aria-pressed="false">A+ Large</button></div>
           <button type="button" id="about-btn" class="about-launch" aria-haspopup="dialog">ⓘ About / Guide</button>
           <!-- Export JSON -->
           <button
@@ -2364,6 +2776,7 @@ SOFTWARE.
         </button>
       </div>
 
+      <div class="reading-inline"><div class="reading-control" role="group" aria-label="Reading text size"><span class="reading-label">Text size</span><button type="button" data-reading-size-choice="normal" aria-pressed="true">A Standard</button><button type="button" data-reading-size-choice="large" aria-pressed="false">A+ Large</button></div></div>
       <!-- Optional OQ/PQ Protocol Tabs (Hidden for other tasks) -->
       <div id="oq-pq-tabs" class="hidden mt-4 flex gap-1 bg-slate-200/60 p-1 rounded-xl">
         <button data-protocol-tab="core" type="button" class="protocol-tab-btn flex-1 py-1.5 px-3 text-xs font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm">
@@ -2400,7 +2813,7 @@ SOFTWARE.
         </button>
       </div>
 
-      <div class="p-5 space-y-3 max-h-[75vh] overflow-y-auto">
+      <div class="p-5 space-y-3 max-h-[75vh] overflow-y-auto"><div class="reading-control" role="group" aria-label="Reading text size"><span class="reading-label">Text size</span><button type="button" data-reading-size-choice="normal" aria-pressed="true">A Standard</button><button type="button" data-reading-size-choice="large" aria-pressed="false">A+ Large</button></div>
         <p class="text-xs text-slate-600 leading-relaxed">
           This dashboard uses company planning presets. GAMP 5 scales effort by risk, complexity and supplier evidence; a category alone never mandates or waives a document. Confirm the applicable scope in the approved IRA/VP.
         </p>
@@ -2483,7 +2896,7 @@ SOFTWARE.
         </button>
       </div>
 
-      <div class="p-5 space-y-4 max-h-[76vh] overflow-y-auto"><p class="text-xs text-slate-600">Company example: daily backups and representative OQ recovery are not universal fixed frequencies. Leverage evidence only where equivalence and risk are documented; repeat isolated restore tests when needed. Never restore destructively on live production.</p>
+      <div class="p-5 space-y-4 max-h-[76vh] overflow-y-auto"><div class="reading-control" role="group" aria-label="Reading text size"><span class="reading-label">Text size</span><button type="button" data-reading-size-choice="normal" aria-pressed="true">A Standard</button><button type="button" data-reading-size-choice="large" aria-pressed="false">A+ Large</button></div><p class="text-xs text-slate-600">Company example: daily backups and representative OQ recovery are not universal fixed frequencies. Leverage evidence only where equivalence and risk are documented; repeat isolated restore tests when needed. Never restore destructively on live production.</p>
         <!-- Core Objective -->
         <div class="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200 text-xs text-slate-700 leading-relaxed">
           <div class="text-[10px] font-bold uppercase tracking-wider text-blue-700 mb-1">Core Regulatory Objective (CPOB Annex 11 Sec 7.2 &bull; 21 CFR 11.10(c) &bull; ISO 27001 A.8.13)</div>
@@ -2585,8 +2998,8 @@ SOFTWARE.
   </div>
 
   <dialog id="about-dialog" aria-labelledby="about-title">
-    <div class="about-head"><div><h2 id="about-title">About &amp; User Guide</h2><p>Project &amp; Qualification Lifecycle Dashboard · v3.3.0</p></div><button type="button" class="about-close" data-about-close aria-label="Close guide">×</button></div>
-    <div class="about-body">
+    <div class="about-head"><div><h2 id="about-title">About &amp; User Guide</h2><p>Project &amp; Qualification Lifecycle Dashboard · v3.3.2</p></div><button type="button" class="about-close" data-about-close aria-label="Close guide">×</button></div>
+    <div class="about-body"><div class="reading-control" role="group" aria-label="Reading text size"><span class="reading-label">Text size</span><button type="button" data-reading-size-choice="normal" aria-pressed="true">A Standard</button><button type="button" data-reading-size-choice="large" aria-pressed="false">A+ Large</button></div>
       <section><h3>What is this dashboard?</h3><p>A practical learning and planning guide for software development and computerised system validation (CSV). It explains which documents and activities are expected, who contributes, what can be prepared in parallel, and which approvals must be in place before execution or release.</p><p>GMP (GxP) is the regulated-system workflow; Non-GMP is the streamlined corporate SDLC workflow. Select the appropriate mode based on the approved impact assessment, not merely the application name.</p></section>
       <section><h3>Start here · five steps</h3><ol><li>Choose <b>GMP or Non-GMP</b>. For GMP, select the applicable GAMP category; for Non-GMP, select the mandatory or optional scope.</li><li>Choose <b>Overview</b> for combined documents, or <b>Detailed Execution</b> for separate protocols and reports.</li><li>Choose <b>Gantt Chart</b> to read left to right, or <b>Blocks / List</b> for a vertically grouped view. Both show the same tasks and planning state.</li><li>Click a task to open its Inspector. Read the gates, checklists, examples, evidence and standards; record planning milestones only after confirming real evidence.</li><li>Use Search, Actor or Topic Trace to find the requirements relevant to your work. Use phase navigation and status filters to focus on the next activity.</li></ol></section>
       <section><h3>What each control does</h3><div class="about-feature-grid">
@@ -2711,7 +3124,7 @@ SOFTWARE.
     const LIFECYCLE_KB = {
       metadata: {
         name: "Project & Qualification Lifecycle Knowledge Base",
-        version: "3.3.0",
+        version: "3.3.2",
         modes: ["GMP", "Non-GMP"],
         gampCategories: {
           1: "Infrastructure Software (OS, DB, Network)",
@@ -3693,7 +4106,7 @@ SOFTWARE.
     // ============================================================================
     (function upgradeKnowledgeBaseV3() {
       const kb = LIFECYCLE_KB;
-      kb.metadata.version = "3.2.0";
+      kb.metadata.version = "3.3.2";
       kb.metadata.viewOptions = ["Overview", "Detailed Execution"];
       kb.metadata.rolloutRule = "All-Site: Core corporate deliverables can be shared once; Per-Site evidence is executed/approved for every applicable site. Single-Site: every applicable activity runs once.";
       kb.metadata.nonGmpPolicyNote = "Project internal policy: IRA, URS and UAT are the mandatory Non-GMP deliverables. Other records remain site-optional; baseline security and live deployment controls still apply.";
@@ -4101,7 +4514,10 @@ SOFTWARE.
 
     function applyTheme(theme) {
       currentTheme = theme === "dark" ? "dark" : "light";
+      document.documentElement.classList.add("theme-switching");
       document.documentElement.setAttribute("data-theme", currentTheme);
+      void document.documentElement.offsetWidth;
+      requestAnimationFrame(()=>document.documentElement.classList.remove("theme-switching"));
       const isDark = currentTheme === "dark";
       themeIconSun.classList.toggle("hidden", isDark);
       themeIconMoon.classList.toggle("hidden", !isDark);
@@ -4174,7 +4590,7 @@ SOFTWARE.
         evidenceText: "Check approved document versions, traceability, training chronology and deviation disposition. Reference controlled records instead of duplicate printouts where allowed. Reassess changed baseline, site differences and recovery evidence before leverage.",
         primaryReferences: "Primary references (verify applicability and revision)",
         aboutTitle: "About & User Guide",
-        aboutVersion: "Project & Qualification Lifecycle Dashboard · v3.3.0",
+        aboutVersion: "Project & Qualification Lifecycle Dashboard · v3.3.2",
         aboutClose: "Got it",
         guideSections: {
           whatTitle: "What is this dashboard?",
@@ -4197,6 +4613,7 @@ SOFTWARE.
             ["Checklist & examples", "Shows the minimum content expected in each document. Checklist ticks are personal progress, not approvals."],
             ["Topic Trace", "Follows one compliance subject across the full lifecycle, for example Backup, Audit Trail or ERES."],
             ["Core / Per-Site", "Core evidence may be leveraged across sites when justified; Per-Site items verify local conditions."],
+            ["Text size", "Standard is the default for longer reading; Large increases guidance text in the Inspector, Topic Trace and guides without enlarging the timeline cards."],
             ["Export JSON", "Exports the knowledge base and gate model for analysis; it is not a formal approved record."]
           ],
           readerTitle: "How to read the lifecycle",
@@ -4242,7 +4659,7 @@ SOFTWARE.
         evidenceText: "Periksa versi dokumen yang disetujui, traceability, kronologi training, dan disposition deviation. Gunakan controlled record yang sudah ada daripada printout duplikat bila diperbolehkan. Tinjau ulang baseline yang berubah, perbedaan antar site, dan bukti recovery sebelum leverage.",
         primaryReferences: "Referensi utama (cek applicability dan revisinya)",
         aboutTitle: "Tentang & Panduan Pengguna",
-        aboutVersion: "Project & Qualification Lifecycle Dashboard · v3.3.0",
+        aboutVersion: "Project & Qualification Lifecycle Dashboard · v3.3.2",
         aboutClose: "Mengerti",
         guideSections: {
           whatTitle: "Apa itu dashboard ini?",
@@ -4265,6 +4682,7 @@ SOFTWARE.
             ["Checklist & contoh", "Menunjukkan isi minimum yang diharapkan pada setiap dokumen. Checklist yang dicentang adalah progres pribadi, bukan approval."],
             ["Topic Trace", "Menelusuri satu topik kepatuhan sepanjang lifecycle, misalnya Backup, Audit Trail, atau ERES."],
             ["Core / Per-Site", "Bukti Core dapat di-leverage lintas site bila memang setara; item Per-Site memverifikasi kondisi lokal."],
+            ["Ukuran teks", "Standar adalah ukuran default untuk membaca; Besar memperbesar teks penjelasan di Inspector, Topic Trace, dan panduan tanpa memperbesar kartu timeline."],
             ["Export JSON", "Mengekspor knowledge base dan model gate untuk analisis; bukan record resmi yang disetujui."]
           ],
           readerTitle: "Cara membaca lifecycle",
@@ -4353,6 +4771,7 @@ SOFTWARE.
       renderTopicTrace();
       if (selectedTaskId) renderDrawerBody();
       if (aboutDialog?.open) openAbout();
+      syncReadingControls();
     }
     function initDescriptionLanguage(){
       try { const saved = localStorage.getItem(DESC_LANGUAGE_STORAGE_KEY); if(saved==='en' || saved==='id'){ applyDescriptionLanguage(saved); return; } } catch(err) {}
@@ -4621,7 +5040,7 @@ SOFTWARE.
     }
     function upgradeV31(){
       const kb=LIFECYCLE_KB;
-      kb.metadata.version='3.2.0';
+      kb.metadata.version='3.3.2';kb.metadata.uiRevision='Theme contrast, comfortable typography, adjustable reading size and modal accessibility';
       kb.metadata.layoutNote="Responsive phase board uses executionModel.phaseGroups and task.boardPhase; old column coordinates remain for backward-compatible exports.";
       kb.metadata.planningNotice='Local reference and readiness simulation only; no formal GMP approval or electronic signature. Gate model is a proposed company workflow, subject to approved IRA/VP/SOP. Category presets are not regulatory mandates.';
       kb.metadata.referenceSources=[{title:'EU GMP Annex 11 (2011) and Annex 15 (2015)',url:'https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en'},{title:'ISPE GAMP 5 second edition',url:'https://ispe.org/publications/guidance-documents/gamp-5-guide-2nd-edition/'},{title:'21 CFR Part 11',url:'https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11'}];
@@ -5653,6 +6072,7 @@ SOFTWARE.
       const docList=(dataset)=>dataset.tasks.map(t=>`<div><b>${escapeHtml(short(t.id))}</b> — ${escapeHtml(t.title)}<br>${escapeHtml(taskDescription(t) || ABOUT_PURPOSE[t.id] || t.exitGate || '')}</div>`).join('');
       const topicList=LIFECYCLE_KB.topicJourneys.map(t=>`<div><b>${escapeHtml(topicText(t,'label'))}</b><br>${escapeHtml(topicText(t,'summary'))}</div>`).join('');
       body.innerHTML=`
+        <div class="reading-control" role="group" aria-label="Reading text size"><span class="reading-label">Text size</span><button type="button" data-reading-size-choice="normal" aria-pressed="true">A Standard</button><button type="button" data-reading-size-choice="large" aria-pressed="false">A+ Large</button></div>
         <section><h3>${escapeHtml(g.whatTitle)}</h3><p>${escapeHtml(g.whatP1)}</p><p>${escapeHtml(g.whatP2)}</p></section>
         <section><h3>${escapeHtml(g.startTitle)}</h3><ol>${g.startSteps.map(step=>`<li>${escapeHtml(step)}</li>`).join('')}</ol></section>
         <section><h3>${escapeHtml(g.controlsTitle)}</h3><div class="about-feature-grid">${g.features.map(([title,desc])=>`<div class="about-feature"><strong>${escapeHtml(title)}</strong>${escapeHtml(desc)}</div>`).join('')}</div></section>
@@ -5661,16 +6081,46 @@ SOFTWARE.
         <div class="about-note"><b>${escapeHtml(currentLanguage==='id' ? 'Penting:' : 'Important:')}</b> ${escapeHtml(g.note)}</div>
       `;
     }
-    function openAbout(){renderAboutBody();if(!aboutDialog.open)aboutDialog.showModal();}
+    function openAbout(){renderAboutBody();syncReadingControls();if(!aboutDialog.open)aboutDialog.showModal();}
     document.getElementById('about-btn').addEventListener('click',openAbout);
     aboutDialog.querySelectorAll('[data-about-close]').forEach(b=>b.onclick=()=>aboutDialog.close());
     aboutDialog.addEventListener('click',e=>{if(e.target===aboutDialog){const r=aboutDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)aboutDialog.close();}});
     aboutDialog.addEventListener('close',()=>document.getElementById('about-btn').focus());
     langEnBtn.addEventListener('click',()=>applyDescriptionLanguage('en'));
     langIdBtn.addEventListener('click',()=>applyDescriptionLanguage('id'));
+
+    // Reading preference is independent of timeline density and theme.
+    const READING_SIZE_KEY='lifecycle_reading_size_v1';
+    let readingSize='normal';
+    function syncReadingControls(){
+      const id=currentLanguage==='id';
+      document.querySelectorAll('.reading-control').forEach(group=>{
+        group.setAttribute('aria-label',id?'Ukuran teks bacaan':'Reading text size');
+        group.querySelector('.reading-label').textContent=id?'Ukuran teks':'Text size';
+        group.querySelectorAll('[data-reading-size-choice]').forEach(b=>{
+          const large=b.dataset.readingSizeChoice==='large';
+          b.textContent=large?(id?'A+ Besar':'A+ Large'):(id?'A Standar':'A Standard');
+          b.setAttribute('aria-pressed',String(b.dataset.readingSizeChoice===readingSize));
+        });
+      });
+    }
+    function setReadingSize(size){
+      readingSize=size==='large'?'large':'normal';
+      document.documentElement.dataset.readingSize=readingSize;
+      try{localStorage.setItem(READING_SIZE_KEY,readingSize);}catch(e){}
+      syncReadingControls();
+    }
+    document.addEventListener('click',e=>{
+      const b=e.target.closest('[data-reading-size-choice]');
+      if(b)setReadingSize(b.dataset.readingSizeChoice);
+    });
+    try{readingSize=localStorage.getItem(READING_SIZE_KEY)==='large'?'large':'normal';}catch(e){}
+    setReadingSize(readingSize);
+
     populateTopicOptions();
     initTheme();
     initDescriptionLanguage();
+    syncReadingControls();
     renderTimeline();
   </script>
 </body>
